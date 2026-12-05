@@ -1,0 +1,5 @@
+# "." ile başlayan tüm dosya ve klasörleri yok say
+.*
+
+# .gitignore'un kendisini hariç tut, yoksa o da ignore edilir
+!.gitignore
